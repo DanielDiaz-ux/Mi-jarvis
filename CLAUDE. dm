@@ -1,0 +1,20 @@
+mi-jarvis/
+├── CLAUDE.md              # Instrucciones para Claude Code
+├── .env.example           # Plantilla de claves (sin claves reales)
+├── .gitignore             # Evita subir .env o archivos temporales
+├── requirements.txt       # Librerías de Python necesarias
+├── Dockerfile             # Para correrlo 24/7 en cualquier servidor
+├── docker-compose.yml     # Para que se reinicie solo si falla
+├── main.py                # Punto de entrada que inicia el bot
+├── core/
+│   ├── __init__.py
+│   └── agent.py           # Cerebro: conecta con la IA y maneja el chat
+├── tools/
+│   ├── __init__.py
+│   └── base_tools.py      # Acciones que puede ejecutar JARVIS
+├── memory/
+│   ├── __init__.py
+│   └── store.py           # Guardar y leer historial o notas
+└── scheduler/
+    ├── __init__.py
+    └── jobs.py            # Tareas automáticas / recordatorios 24/7
